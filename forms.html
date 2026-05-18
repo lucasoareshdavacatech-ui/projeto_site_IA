@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>avanca tech</title>
+    <!-- ligando pasta css -->
+    <link rel="stylesheet" href="./css/forms.css">
+    <!-- Conectando logo das redes sociais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="cabecalho">
+        <header class="header">
+
+            <div class="left">
+                <div class="img-box">
+                    <img class="logo" src="./img/logo.png" alt="">
+                </div>
+                <h1 class="title">Avança Tech</h1>
+            </div>
+
+            <div class="buttons">
+                <a href="./index.html"><button class="principal">principal</button></a>
+                <a href="./cards.html"><button class="produtos">Produtos</button></a>
+                <a href="./forms.html"><button class="formulario">Formulário</button></a>
+            </div>
+
+        </header>
+    </div>
+    <div class="container">
+        <div>
+            <h2 class="form-title">Formulario</h2>
+
+            <form class="form" action="submit_form.php" method="post">
+
+                <div class="form-container">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="address">Endereço:</label>
+                    <input type="text" id="address" name="address" required>
+
+                    <label for="CEP">CEP:</label>
+                    <input type="text" id="CEP" name="CEP" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="logradouro">Bairro:</label>
+                    <input type="text" id="neighborhood" name="neighborhood" required>
+
+                    <label for="city">Cidade:</label>
+                    <input type="text" id="city" name="city" required>
+
+                    <label for="state">Estado:</label>
+                    <input type="text" id="state" name="state" required>
+
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" rows="4" maxlength="50" required></textarea>
+
+                    <input type="submit" value="Cadastrar">
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+
+    <footer class="rodape">
+
+
+        <div class="redes-button">
+            <a href="#" class="redes-sociais">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="redes-sociais">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="#" class="redes-sociais">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+        </div>
+        <div class="rodape-text">
+            <p> &copy; Avança Tech : Lucas Soares </p>
+        </div>
+    </footer>
+
+</body>
+<script src="./js/script.js"></script>
+
+</html>
